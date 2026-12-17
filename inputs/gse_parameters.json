@@ -1,0 +1,45 @@
+{
+  "simulation": {
+    "n_paths": 10000,
+    "n_years": 10,
+    "steps_per_year": 12,
+    "random_seed": 12345,
+    "solvency_checks_per_year": 4,
+    "liability_adjustments_per_year": 4,
+    "save_path_logs": false
+  },
+  "market": {
+    "risk_free_rate": 0.025,
+    "expected_asset_return": 0.035,
+    "liability_funding_spread": 0.005
+  },
+  "gse": {
+    "initial_assets": 100000,
+    "initial_liabilities": 95000,
+    "market_equity": 5000,
+    "dividend_yield_on_equity": 0.02,
+    "asset_growth_rate": 0.01,
+    "new_liabilities_per_new_asset": 1.0
+  },
+  "solvency_rules": {
+    "default_trigger": 0.99,
+    "stress_vol_trigger": 1.01,
+    "liability_adjust_rate_down": 0.15,
+    "liability_adjust_rate_up": 0.30
+  },
+  "run_defaults": {
+    "asset_vol": 0.025,
+    "target_capital_ratio": 0.07,
+    "stress_vol_multiplier": 1
+  },
+  "sensitivity_grid": {
+    "asset_vol": [0.01, 0.015, 0.02, 0.025],
+    "target_capital_ratio": [0.08, 0.07, 0.06, 0.05, 0.04],
+    "stress_vol_multiplier": [1, 2]
+  },
+  "scenario_runs": {
+    "target_capital_ratio": [0.06, 0.05],
+    "stress_vol_multiplier": 1,
+    "bank_asset_vol": 0.0313
+  }
+}

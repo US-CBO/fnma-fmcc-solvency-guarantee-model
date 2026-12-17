@@ -1,0 +1,6 @@
+factor,annualized_vol
+IR level (10yr Treasury),0.00896
+IR slope (10yr - 2yr),0.00596
+MBS spread (mortgage - Treasury),0.00633
+Credit (mortgage delinquency rate),0.00698
+HPI log-change (FHFA purchase-only),0.01859

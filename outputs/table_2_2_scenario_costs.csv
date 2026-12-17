@@ -1,0 +1,15 @@
+scenario,underwriting,asset_vol,target_capital_ratio,stress_vol_multiplier,avg_prob_rn,avg_prob_phys,avg_cost_rn,avg_vol_rn,avg_vol_phys,cost_bp_per_year,cost_pv_share_of_assets
+Guarantee + CRT,Prime / Current Standards,0.00917,0.06,1,0.0214,0.0,24.484,0.00917,0.00917,0.28,0.0002448
+Guarantee + CRT,Prime / Current Standards,0.00917,0.05,1,0.0657,0.0,78.244,0.00917,0.00917,0.88,0.0007824
+Guarantee + CRT,Higher Risk / Pre-Crisis,0.01667,0.06,1,0.2508,0.0103,343.974,0.01667,0.01667,3.89,0.0034397
+Guarantee + CRT,Higher Risk / Pre-Crisis,0.01667,0.05,1,0.3533,0.0213,495.024,0.01667,0.01667,5.59,0.0049502
+"Guarantee, No CRT",Prime / Current Standards,0.00982,0.06,1,0.0323,0.0,37.763,0.00982,0.00982,0.43,0.0003776
+"Guarantee, No CRT",Prime / Current Standards,0.00982,0.05,1,0.0874,0.0,106.35,0.00982,0.00982,1.2,0.0010635
+"Guarantee, No CRT",Higher Risk / Pre-Crisis,0.01841,0.06,1,0.3078,0.0241,437.874,0.01841,0.01841,4.95,0.0043787
+"Guarantee, No CRT",Higher Risk / Pre-Crisis,0.01841,0.05,1,0.4116,0.0429,600.597,0.01841,0.01841,6.79,0.006006
+Retained Portfolio,Prime / Current Standards,0.04114,0.06,1,0.7274,0.4877,1492.698,0.04114,0.04114,16.87,0.014927
+Retained Portfolio,Prime / Current Standards,0.04114,0.05,1,0.7728,0.5475,1618.395,0.04114,0.04114,18.29,0.016184
+Retained Portfolio,Higher Risk / Pre-Crisis,0.04811,0.06,1,0.7814,0.598,1771.351,0.04811,0.04811,20.02,0.0177135
+Retained Portfolio,Higher Risk / Pre-Crisis,0.04811,0.05,1,0.8197,0.6468,1874.517,0.04811,0.04811,21.19,0.0187452
+Bank (Pennacchi),,0.0313,0.06,1,0.6129,0.2857,1094.785,0.0313,0.0313,12.37,0.0109479
+Bank (Pennacchi),,0.0313,0.05,1,0.6773,0.3502,1235.562,0.0313,0.0313,13.96,0.0123556

@@ -1,0 +1,7 @@
+scenario (percent of variance),ir_level,ir_slope,mbs_spread,credit,hpi
+Guarantee + CRT / Prime / Current Standards,43.5,0.2,24.2,2.9,29.3
+Guarantee + CRT / Higher Risk / Pre-Crisis,16.3,0.1,22.4,5.9,55.4
+"Guarantee, No CRT / Prime / Current Standards",37.9,0.1,26.6,3.2,32.2
+"Guarantee, No CRT / Higher Risk / Pre-Crisis",13.3,0.1,23.2,6.1,57.3
+Retained Portfolio / Prime / Current Standards,96.1,0.3,1.5,0.2,1.8
+Retained Portfolio / Higher Risk / Pre-Crisis,86.8,0.6,3.4,0.9,8.4
